@@ -2,6 +2,8 @@
 * [java](java/index)
 * [unix](unix/index)
 
+* [testjava](java/index.md)
+
 <br/>
 <br/>
 <br/>
