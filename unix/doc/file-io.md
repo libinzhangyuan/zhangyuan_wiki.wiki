@@ -1,5 +1,9 @@
 # File IO
 
+io模型:
+https://www.tuicool.com/articles/6F3Ejy
+
+
 ### fflush和fsync的联系和区别
 ```
 1.提供者fflush是libc.a中提供的方法，fsync是系统提供的系统调用。
