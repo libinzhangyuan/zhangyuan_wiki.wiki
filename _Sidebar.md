@@ -1,2 +1,2 @@
-* [java](/libinzhangyuan/zhangyuan_wiki/blob/master/java/index)
+* [java](java/index)
 * [unix](unix/index)
