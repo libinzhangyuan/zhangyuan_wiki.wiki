@@ -3,6 +3,8 @@
 * [unix](unix/index)
 
 * [testjava](java/index.md)
+[testjava](https://github.com/libinzhangyuan/zhangyuan_wiki/wiki/java/index)
+[testjava](https://github.com/libinzhangyuan/zhangyuan_wiki/wiki/java/index.md)
 
 <br/>
 <br/>
